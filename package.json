@@ -107,7 +107,7 @@
   },
   "unpkg": "lib/openpix-react.umd.js",
   "dependencies": {
-    "@types/express-serve-static-core": "^4.17.18"
+    "@types/express-serve-static-core": "^5.1.4"
   },
   "resolutions": {
     "node-releases": "2.0.27"
